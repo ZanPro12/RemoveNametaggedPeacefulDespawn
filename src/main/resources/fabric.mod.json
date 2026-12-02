@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "removenametaggedpeacefuldespawn",
+  "version": "${version}",
+  "name": "Remove Nametagged Peaceful Despawn",
+  "description": "Reworks Peaceful handling so custom-named hostile mobs can load and persist while unnamed hostile spawning remains blocked.",
+  "authors": [
+    "ZanPro"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zanpro.removenametaggedpeacefuldespawn.RemoveNametaggedPeacefulDespawn"
+    ]
+  },
+  "mixins": [
+    "removenametaggedpeacefuldespawn.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25"
+  }
+}
